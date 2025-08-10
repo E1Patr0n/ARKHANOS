@@ -1,0 +1,181 @@
+2025-08-10 02:19:12.494 | INFO     | __main__:main:21 - ARKHANOS_ONE DRY_RUN. Symbols=BTCUSDT,ETHUSDT,SOLUSDT,BNBUSDT
+2025-08-10 02:19:12.495 | INFO     | __main__:main:34 - [OPEN-DRY] BTCUSDT qty=0.000049 entry=24696.83 conf=0.70 regime={'trend': 'down', 'vol': 'low', 'w_trend': 0.5, 'w_mean': 0.3, 'w_break': 0.2}
+2025-08-10 02:19:12.496 | INFO     | __main__:main:34 - [OPEN-DRY] BNBUSDT qty=0.000032 entry=30805.79 conf=0.70 regime={'trend': 'up', 'vol': 'low', 'w_trend': 0.5, 'w_mean': 0.3, 'w_break': 0.2}
+2025-08-10 02:19:16.499 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=2
+2025-08-10 02:19:22.504 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=2
+2025-08-10 02:19:28.513 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=2
+2025-08-10 02:19:34.518 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=2
+2025-08-10 02:19:40.525 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=2
+2025-08-10 02:19:46.529 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=2
+2025-08-10 02:19:52.538 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=2
+2025-08-10 02:19:58.546 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=2
+2025-08-10 02:20:04.556 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=2
+2025-08-10 02:20:10.561 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=2
+2025-08-10 02:20:16.566 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=2
+2025-08-10 02:20:22.570 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=2
+2025-08-10 02:32:11.024 | INFO     | __main__:main:32 - ARKHANOS_ONE TESTNET starting... URL=https://testnet.binancefuture.com
+2025-08-10 02:32:11.827 | WARNING  | __main__:main:36 - leverage BTCUSDT: API Secret required for private endpoints
+2025-08-10 02:32:11.827 | WARNING  | __main__:main:36 - leverage ETHUSDT: API Secret required for private endpoints
+2025-08-10 02:32:11.827 | WARNING  | __main__:main:36 - leverage SOLUSDT: API Secret required for private endpoints
+2025-08-10 02:32:11.827 | WARNING  | __main__:main:36 - leverage BNBUSDT: API Secret required for private endpoints
+2025-08-10 02:35:16.700 | INFO     | __main__:main:28 - ARKHANOS_ONE TESTNET starting... URL=https://testnet.binancefuture.com
+2025-08-10 02:35:17.915 | WARNING  | __main__:main:32 - leverage BTCUSDT: API Secret required for private endpoints
+2025-08-10 02:35:17.915 | WARNING  | __main__:main:32 - leverage ETHUSDT: API Secret required for private endpoints
+2025-08-10 02:35:17.916 | WARNING  | __main__:main:32 - leverage SOLUSDT: API Secret required for private endpoints
+2025-08-10 02:35:17.916 | WARNING  | __main__:main:32 - leverage BNBUSDT: API Secret required for private endpoints
+2025-08-10 02:35:20.221 | ERROR    | __main__:on_kline:50 - open BNBUSDT: API Secret required for private endpoints
+2025-08-10 02:36:56.502 | ERROR    | __main__:on_kline:50 - open BNBUSDT: API Secret required for private endpoints
+2025-08-10 02:37:28.005 | INFO     | __main__:main:28 - ARKHANOS_ONE TESTNET starting... URL=https://testnet.binancefuture.com
+2025-08-10 02:37:29.237 | WARNING  | __main__:main:32 - leverage BTCUSDT: API Secret required for private endpoints
+2025-08-10 02:37:29.237 | WARNING  | __main__:main:32 - leverage ETHUSDT: API Secret required for private endpoints
+2025-08-10 02:37:29.237 | WARNING  | __main__:main:32 - leverage SOLUSDT: API Secret required for private endpoints
+2025-08-10 02:37:29.238 | WARNING  | __main__:main:32 - leverage BNBUSDT: API Secret required for private endpoints
+2025-08-10 02:41:39.457 | INFO     | __main__:main:28 - ARKHANOS_ONE TESTNET starting... URL=https://testnet.binancefuture.com
+2025-08-10 02:41:40.680 | WARNING  | __main__:main:32 - leverage BTCUSDT: API Secret required for private endpoints
+2025-08-10 02:41:40.680 | WARNING  | __main__:main:32 - leverage ETHUSDT: API Secret required for private endpoints
+2025-08-10 02:41:40.680 | WARNING  | __main__:main:32 - leverage SOLUSDT: API Secret required for private endpoints
+2025-08-10 02:41:40.680 | WARNING  | __main__:main:32 - leverage BNBUSDT: API Secret required for private endpoints
+2025-08-10 02:43:08.514 | INFO     | __main__:main:28 - ARKHANOS_ONE TESTNET starting... URL=https://testnet.binancefuture.com
+2025-08-10 02:43:09.871 | WARNING  | __main__:main:32 - leverage BTCUSDT: API Secret required for private endpoints
+2025-08-10 02:43:09.871 | WARNING  | __main__:main:32 - leverage ETHUSDT: API Secret required for private endpoints
+2025-08-10 02:43:09.871 | WARNING  | __main__:main:32 - leverage SOLUSDT: API Secret required for private endpoints
+2025-08-10 02:43:09.873 | WARNING  | __main__:main:32 - leverage BNBUSDT: API Secret required for private endpoints
+2025-08-10 02:45:08.899 | INFO     | __main__:main:21 - ARKHANOS_ONE DRY_RUN. Symbols=BTCUSDT,ETHUSDT,SOLUSDT,BNBUSDT
+2025-08-10 02:45:12.905 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=0
+2025-08-10 02:45:18.909 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=0
+2025-08-10 02:45:24.914 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=0
+2025-08-10 02:45:30.919 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=0
+2025-08-10 02:45:36.925 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=0
+2025-08-10 02:45:42.930 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=0
+2025-08-10 02:45:48.935 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=0
+2025-08-10 02:45:54.939 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=0
+2025-08-10 02:46:00.943 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=0
+2025-08-10 02:46:06.948 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=0
+2025-08-10 02:46:12.952 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=0
+2025-08-10 02:46:18.957 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=0
+2025-08-10 02:46:24.963 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=0
+2025-08-10 02:46:30.970 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=0
+2025-08-10 02:46:36.979 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=0
+2025-08-10 02:46:42.982 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=0
+2025-08-10 02:46:48.991 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=0
+2025-08-10 02:46:55.003 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=0
+2025-08-10 02:47:01.012 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=0
+2025-08-10 02:47:07.023 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=0
+2025-08-10 02:47:13.031 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=0
+2025-08-10 02:47:19.040 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=0
+2025-08-10 02:47:25.046 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=0
+2025-08-10 02:47:31.053 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=0
+2025-08-10 02:47:37.062 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=0
+2025-08-10 02:47:43.068 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=0
+2025-08-10 02:47:49.074 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=0
+2025-08-10 02:47:55.079 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=0
+2025-08-10 02:48:01.085 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=0
+2025-08-10 02:48:07.090 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=0
+2025-08-10 02:48:13.095 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=0
+2025-08-10 02:48:19.101 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=0
+2025-08-10 02:48:25.106 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=0
+2025-08-10 02:48:31.113 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=0
+2025-08-10 02:48:37.117 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=0
+2025-08-10 02:48:43.125 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=0
+2025-08-10 02:48:49.131 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=0
+2025-08-10 02:48:55.137 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=0
+2025-08-10 02:49:01.142 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=0
+2025-08-10 02:49:07.146 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=0
+2025-08-10 02:49:13.151 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=0
+2025-08-10 02:49:19.156 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=0
+2025-08-10 02:49:25.160 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=0
+2025-08-10 02:49:31.165 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=0
+2025-08-10 02:49:37.169 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=0
+2025-08-10 02:49:43.173 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=0
+2025-08-10 02:49:49.178 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=0
+2025-08-10 02:49:55.181 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=0
+2025-08-10 02:50:01.188 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=0
+2025-08-10 02:50:07.193 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=0
+2025-08-10 02:50:13.200 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=0
+2025-08-10 02:50:19.206 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=0
+2025-08-10 02:50:25.213 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=0
+2025-08-10 02:50:31.218 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=0
+2025-08-10 02:50:37.225 | INFO     | __main__:main:55 - [STATUS] eq=10000.00 realized=0.00 unrealized=0.00 open=0
+2025-08-10 02:51:59.000 | INFO     | __main__:main:24 - KEY seen: True, SECRET seen: True
+2025-08-10 02:51:59.000 | INFO     | __main__:main:29 - ARKHANOS_ONE TESTNET starting... URL=https://testnet.binancefuture.com
+2025-08-10 02:52:00.710 | WARNING  | __main__:main:33 - leverage BTCUSDT: APIError(code=-2014): API-key format invalid.
+2025-08-10 02:52:01.493 | WARNING  | __main__:main:33 - leverage ETHUSDT: APIError(code=-2014): API-key format invalid.
+2025-08-10 02:52:02.238 | WARNING  | __main__:main:33 - leverage SOLUSDT: APIError(code=-2014): API-key format invalid.
+2025-08-10 02:52:02.569 | WARNING  | __main__:main:33 - leverage BNBUSDT: APIError(code=-2014): API-key format invalid.
+2025-08-10 02:53:31.973 | INFO     | __main__:main:24 - KEY seen: True, SECRET seen: True
+2025-08-10 02:53:31.973 | INFO     | __main__:main:29 - ARKHANOS_ONE TESTNET starting... URL=https://testnet.binancefuture.com
+2025-08-10 02:53:33.653 | WARNING  | __main__:main:33 - leverage BTCUSDT: APIError(code=-2014): API-key format invalid.
+2025-08-10 02:53:33.950 | WARNING  | __main__:main:33 - leverage ETHUSDT: APIError(code=-2014): API-key format invalid.
+2025-08-10 02:53:34.696 | WARNING  | __main__:main:33 - leverage SOLUSDT: APIError(code=-2014): API-key format invalid.
+2025-08-10 02:53:34.995 | WARNING  | __main__:main:33 - leverage BNBUSDT: APIError(code=-2014): API-key format invalid.
+2025-08-10 02:55:44.918 | INFO     | __main__:<module>:13 - KEY seen: True, SECRET seen: True, key_len=16, secret_len=19
+2025-08-10 02:55:45.415 | INFO     | __main__:main:28 - KEY seen: True, SECRET seen: True
+2025-08-10 02:55:45.415 | INFO     | __main__:main:33 - ARKHANOS_ONE TESTNET starting... URL=https://testnet.binancefuture.com
+2025-08-10 02:55:47.040 | WARNING  | __main__:main:37 - leverage BTCUSDT: APIError(code=-2014): API-key format invalid.
+2025-08-10 02:55:47.782 | WARNING  | __main__:main:37 - leverage ETHUSDT: APIError(code=-2014): API-key format invalid.
+2025-08-10 02:55:48.079 | WARNING  | __main__:main:37 - leverage SOLUSDT: APIError(code=-2014): API-key format invalid.
+2025-08-10 02:55:48.361 | WARNING  | __main__:main:37 - leverage BNBUSDT: APIError(code=-2014): API-key format invalid.
+2025-08-10 02:57:22.284 | INFO     | __main__:<module>:13 - KEY seen: True, SECRET seen: True, key_len=16, secret_len=19
+2025-08-10 02:57:22.779 | INFO     | __main__:main:28 - KEY seen: True, SECRET seen: True
+2025-08-10 02:57:22.780 | INFO     | __main__:main:33 - ARKHANOS_ONE TESTNET starting... URL=https://testnet.binancefuture.com
+2025-08-10 02:57:24.978 | WARNING  | __main__:main:37 - leverage BTCUSDT: APIError(code=-2014): API-key format invalid.
+2025-08-10 02:57:25.732 | WARNING  | __main__:main:37 - leverage ETHUSDT: APIError(code=-2014): API-key format invalid.
+2025-08-10 02:57:26.026 | WARNING  | __main__:main:37 - leverage SOLUSDT: APIError(code=-2014): API-key format invalid.
+2025-08-10 02:57:26.776 | WARNING  | __main__:main:37 - leverage BNBUSDT: APIError(code=-2014): API-key format invalid.
+2025-08-10 02:59:14.752 | INFO     | __main__:<module>:13 - KEY seen: True, SECRET seen: True, key_len=16, secret_len=19
+2025-08-10 02:59:15.259 | INFO     | __main__:main:28 - KEY seen: True, SECRET seen: True
+2025-08-10 02:59:15.259 | INFO     | __main__:main:33 - ARKHANOS_ONE TESTNET starting... URL=https://testnet.binancefuture.com
+2025-08-10 02:59:17.451 | WARNING  | __main__:main:37 - leverage BTCUSDT: APIError(code=-2014): API-key format invalid.
+2025-08-10 02:59:18.195 | WARNING  | __main__:main:37 - leverage ETHUSDT: APIError(code=-2014): API-key format invalid.
+2025-08-10 02:59:18.945 | WARNING  | __main__:main:37 - leverage SOLUSDT: APIError(code=-2014): API-key format invalid.
+2025-08-10 02:59:19.231 | WARNING  | __main__:main:37 - leverage BNBUSDT: APIError(code=-2014): API-key format invalid.
+2025-08-10 03:01:24.665 | INFO     | __main__:<module>:13 - KEY seen: True, SECRET seen: True, key_len=16, secret_len=19
+2025-08-10 03:01:25.173 | INFO     | __main__:main:28 - KEY seen: True, SECRET seen: True
+2025-08-10 03:01:25.173 | INFO     | __main__:main:33 - ARKHANOS_ONE TESTNET starting... URL=https://testnet.binancefuture.com
+2025-08-10 03:01:27.215 | WARNING  | __main__:main:37 - leverage BTCUSDT: APIError(code=-2014): API-key format invalid.
+2025-08-10 03:01:27.965 | WARNING  | __main__:main:37 - leverage ETHUSDT: APIError(code=-2014): API-key format invalid.
+2025-08-10 03:01:28.699 | WARNING  | __main__:main:37 - leverage SOLUSDT: APIError(code=-2014): API-key format invalid.
+2025-08-10 03:01:28.982 | WARNING  | __main__:main:37 - leverage BNBUSDT: APIError(code=-2014): API-key format invalid.
+2025-08-10 03:03:02.248 | INFO     | __main__:<module>:13 - KEY seen: True, SECRET seen: True, key_len=64, secret_len=64
+2025-08-10 03:03:02.731 | INFO     | __main__:main:28 - KEY seen: True, SECRET seen: True
+2025-08-10 03:03:02.731 | INFO     | __main__:main:33 - ARKHANOS_ONE TESTNET starting... URL=https://testnet.binancefuture.com
+2025-08-10 03:04:33.846 | INFO     | __main__:<module>:13 - KEY seen: True, SECRET seen: True, key_len=64, secret_len=64
+2025-08-10 03:04:34.324 | INFO     | __main__:main:28 - KEY seen: True, SECRET seen: True
+2025-08-10 03:04:34.324 | INFO     | __main__:main:33 - ARKHANOS_ONE TESTNET starting... URL=https://testnet.binancefuture.com
+2025-08-10 03:04:49.783 | ERROR    | __main__:on_kline:54 - open ETHUSDT: APIError(code=-1111): Precision is over the maximum defined for this asset.
+2025-08-10 03:09:43.301 | INFO     | __main__:main:58 - KEY seen: True, SECRET seen: True, key_len=64, secret_len=64
+2025-08-10 03:09:43.302 | INFO     | __main__:main:67 - ARKHANOS_ONE TESTNET starting... URL=https://testnet.binancefuture.com
+2025-08-10 03:09:45.703 | INFO     | __main__:main:83 - Loaded filters for 548 symbols
+2025-08-10 03:15:59.625 | INFO     | __main__:on_kline:125 - [OPEN] BNBUSDT qty=0.01 entry=725.0000 conf=0.61 regime={'trend': 'neutral', 'vol': 'low', 'w_trend': 0.34, 'w_mean': 0.33, 'w_break': 0.33}
+2025-08-10 03:18:42.955 | INFO     | __main__:<module>:157 - Execution stopped by user.
+2025-08-10 03:22:56.863 | INFO     | __main__:main:80 - KEY seen: True, SECRET seen: True, key_len=64, secret_len=64
+2025-08-10 03:22:59.211 | INFO     | __main__:main:99 - Loaded filters for 548 symbols
+2025-08-10 03:24:49.968 | INFO     | __main__:main:80 - KEY seen: True, SECRET seen: True, key_len=64, secret_len=64
+2025-08-10 03:24:51.916 | INFO     | __main__:main:99 - Loaded filters for 548 symbols
+2025-08-10 03:34:41.916 | INFO     | __main__:<module>:110 - Execution stopped by user.
+2025-08-10 04:13:39.808 | INFO     | __main__:main:106 - KEY seen: True, SECRET seen: True
+2025-08-10 04:13:41.015 | INFO     | __main__:trade_symbol:38 - 🔍 Watching BTCUSDT ...
+2025-08-10 04:13:41.016 | INFO     | __main__:trade_symbol:38 - 🔍 Watching ETHUSDT ...
+2025-08-10 04:13:41.016 | INFO     | __main__:trade_symbol:38 - 🔍 Watching BNBUSDT ...
+2025-08-10 04:13:41.016 | INFO     | __main__:trade_symbol:38 - 🔍 Watching SOLUSDT ...
+2025-08-10 04:14:57.246 | INFO     | __main__:main:106 - KEY seen: True, SECRET seen: True
+2025-08-10 04:14:58.942 | INFO     | __main__:trade_symbol:38 - 🔍 Watching BTCUSDT ...
+2025-08-10 04:14:58.943 | INFO     | __main__:trade_symbol:38 - 🔍 Watching ETHUSDT ...
+2025-08-10 04:14:58.943 | INFO     | __main__:trade_symbol:38 - 🔍 Watching BNBUSDT ...
+2025-08-10 04:14:58.943 | INFO     | __main__:trade_symbol:38 - 🔍 Watching SOLUSDT ...
+2025-08-10 04:15:44.964 | INFO     | __main__:main:106 - KEY seen: True, SECRET seen: True
+2025-08-10 04:15:46.566 | INFO     | __main__:trade_symbol:38 - 🔍 Watching BTCUSDT ...
+2025-08-10 04:15:46.566 | INFO     | __main__:trade_symbol:38 - 🔍 Watching ETHUSDT ...
+2025-08-10 04:15:46.567 | INFO     | __main__:trade_symbol:38 - 🔍 Watching BNBUSDT ...
+2025-08-10 04:15:46.567 | INFO     | __main__:trade_symbol:38 - 🔍 Watching SOLUSDT ...
+2025-08-10 04:15:59.493 | INFO     | __main__:<module>:117 - 🛑 ARKHANOS stopped by user.
+2025-08-10 04:18:01.239 | INFO     | __main__:main:106 - KEY seen: True, SECRET seen: True
+2025-08-10 04:18:02.467 | INFO     | __main__:trade_symbol:38 - 🔍 Watching BTCUSDT ...
+2025-08-10 04:18:02.467 | INFO     | __main__:trade_symbol:38 - 🔍 Watching ETHUSDT ...
+2025-08-10 04:18:02.467 | INFO     | __main__:trade_symbol:38 - 🔍 Watching BNBUSDT ...
+2025-08-10 04:18:02.467 | INFO     | __main__:trade_symbol:38 - 🔍 Watching SOLUSDT ...
+2025-08-10 04:18:11.088 | INFO     | __main__:main:106 - KEY seen: True, SECRET seen: True
+2025-08-10 04:18:12.222 | INFO     | __main__:trade_symbol:38 - 🔍 Watching BTCUSDT ...
+2025-08-10 04:18:12.222 | INFO     | __main__:trade_symbol:38 - 🔍 Watching ETHUSDT ...
+2025-08-10 04:18:12.222 | INFO     | __main__:trade_symbol:38 - 🔍 Watching BNBUSDT ...
+2025-08-10 04:18:12.223 | INFO     | __main__:trade_symbol:38 - 🔍 Watching SOLUSDT ...

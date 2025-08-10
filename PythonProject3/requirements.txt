@@ -1,0 +1,12 @@
+
+python-binance==1.0.19
+websockets>=10.4
+loguru>=0.7.2
+numpy>=1.26.0
+pandas>=2.0.0
+python-dateutil>=2.8.2
+# Optional if you later swap in a real model
+xgboost>=2.0.0
+python-binance==1.0.19
+aiohttp
+joblib
